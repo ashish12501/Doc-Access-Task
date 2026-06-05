@@ -1,4 +1,4 @@
-const BASE = "http://localhost:5500";
+const BASE = "https://doc-access-task.onrender.com";
 
 const getToken = () => localStorage.getItem("token");
 
